@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "stop-slop-zh",
+  "description": "中文写作去AI味：以自然的人类作家风格写作，或校对清除已有文字的AI腔（套话、空转句、表演性结构、助手残留）。",
+  "version": "0.1.0",
+  "author": {
+    "name": "SutraHsing",
+    "url": "https://github.com/SutraHsing"
+  },
+  "homepage": "https://github.com/SutraHsing/stop-slop-zh",
+  "repository": "https://github.com/SutraHsing/stop-slop-zh",
+  "keywords": [
+    "writing",
+    "chinese",
+    "ai-slop",
+    "editing",
+    "proofreading"
+  ]
+}

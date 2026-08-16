@@ -1,0 +1,22 @@
+{
+  "name": "stop-slop-zh",
+  "owner": {
+    "name": "SutraHsing",
+    "url": "https://github.com/SutraHsing"
+  },
+  "description": "中文去AI味 skill，作为可安装的 Claude Code 插件发布。",
+  "plugins": [
+    {
+      "name": "stop-slop-zh",
+      "source": "./",
+      "description": "中文写作去AI味：自然的人类作家风格写作，或校对清除已有文字的AI腔。",
+      "category": "writing",
+      "keywords": [
+        "writing",
+        "chinese",
+        "ai-slop",
+        "editing"
+      ]
+    }
+  ]
+}

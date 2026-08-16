@@ -1,0 +1,6 @@
+# 维护本 skill 用的第三方开发工具（来自 mattpocock/skills），不随仓库分发：
+# skills CLI 会扫描 .agents/skills/，推上 GitHub 会被当作本仓库的第二个 skill 安装
+.agents/
+skills-lock.json
+
+.DS_Store
